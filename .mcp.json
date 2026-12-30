@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ceointerviews": {
+      "type": "http",
+      "url": "https://mcp.ceointerviews.ai/mcp"
+    }
+  }
+}

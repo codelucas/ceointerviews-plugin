@@ -1,0 +1,25 @@
+{
+  "name": "ceointerviews",
+  "displayName": "CEOInterviews",
+  "version": "0.1.1",
+  "description": "Find and compare what CEOs, executives and public officials said in interviews, podcasts, earnings calls and conferences. Includes a weekly watchlist digest and management call prep.",
+  "author": {
+    "name": "CEOInterviews.AI",
+    "email": "lucas@ceointerviews.ai",
+    "url": "https://ceointerviews.ai"
+  },
+  "homepage": "https://ceointerviews.ai",
+  "privacyPolicyUrl": "https://ceointerviews.ai/privacy_policy/",
+  "license": "Apache-2.0",
+  "keywords": [
+    "executives",
+    "transcripts",
+    "quotes",
+    "earnings calls",
+    "podcasts",
+    "investment research"
+  ],
+  "termsOfServiceUrl": "https://ceointerviews.ai/terms_of_service/",
+  "supportUrl": "https://ceointerviews.ai/support/",
+  "repository": "https://github.com/codelucas/ceointerviews-plugin"
+}

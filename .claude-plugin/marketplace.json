@@ -1,0 +1,15 @@
+{
+  "name": "ceointerviews",
+  "description": "The CEOInterviews plugin for Claude.",
+  "owner": {
+    "name": "CEOInterviews.AI",
+    "email": "lucas@ceointerviews.ai"
+  },
+  "plugins": [
+    {
+      "name": "ceointerviews",
+      "source": "./",
+      "description": "Find and compare what CEOs, executives and public officials said in interviews, podcasts, earnings calls and conferences. Includes a weekly watchlist digest and management call prep."
+    }
+  ]
+}
